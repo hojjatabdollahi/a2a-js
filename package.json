@@ -97,6 +97,7 @@
   },
   "scripts": {
     "build": "tsup",
+    "prepare": "tsup",
     "test": "vitest run",
     "test:edge": "vitest run --config vitest.edge.config.ts",
     "lint": "tsc --noEmit && npx eslint . --fix && betterer precommit",
